@@ -1,5 +1,15 @@
 # Which incidents disappear inside a 91% score?
 
+## Human-in-the-loop evaluation
+
+Run `python human_review.py label` and then `python human_review.py compare`. Use the evidence and the routing rules to label each proposal as pass, fail or unsure. The first command writes one local file and refuses to overwrite it. A change in the evidence or rubric invalidates the labels. The second command flags unresolved cases. No human labels are included in this repository.
+
+## Deterministic and model-based graders
+
+The LLM-as-a-Judge accepted 0/1 verified successes and rejected 5/5 failures. A 5/6 agreement score conceals zero sensitivity to success. Tool-calling evaluation separately checks both read operations. The [MCP integration](agent.py) constrains available tools and the [verifier](investigator.py) checks the resulting evidence. The language model never remediates an incident.
+
+[Project evidence and related studies](CAPABILITIES.md)
+
 ## Method
 
 The [read-only simulator](investigator.py) exposes freshness and quality. A small neural policy chooses two reads and a route. REINFORCE rewards collecting both observations and matching the verified diagnosis. I compared uniform and inverse-frequency training with the same seeds, action budget and verifier.
@@ -26,7 +36,7 @@ The six original cases informed development. The additional 112 combinations exe
 
 ## Reproduce the study
 
-Use the matching research versions of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
+Use the matching research versions of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/tree/research/agent-evaluation). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
 
 ```sh
 python acceleration/run.py .. runs/fixed --age-days 15 --approved-simulation

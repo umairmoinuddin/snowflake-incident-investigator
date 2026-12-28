@@ -2,7 +2,13 @@
 
 **Which incidents disappear inside a 91% score?** The policy missed all ten upstream failures in a 112-case simulation. Inverse-frequency weighting recovered all ten across three seeds. The verifier also caught six correct answers backed by incomplete evidence.
 
-[Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_policy.py)
+[Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_policy.py) · [Research capabilities](CAPABILITIES.md)
+
+## Tool-calling evaluation
+
+**MCP and connector architecture** determine which observations the investigator can request.
+
+The [MCP server](agent.py) exposes freshness and quality reads. **Deterministic and model-based graders** disagree on billing. The **LLM-as-a-Judge** rejected every proposal, including the verified billing route. [Human-in-the-loop evaluation](human_review.py) lets a reviewer inspect both tool calls and label the proposal before seeing either verdict.
 
 ## Snowflake incident investigator with Claude Agent SDK
 
