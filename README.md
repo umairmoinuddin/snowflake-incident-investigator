@@ -20,6 +20,14 @@ Run `python transfer.py > observed.json` with the [training dependencies](https:
 
 [Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_policy.py) · [Research capabilities](CAPABILITIES.md)
 
+## My engineering decisions
+
+- **I designed** a read-only investigation that requires evidence about freshness and duplicates before accepting an incident route.
+- **I implemented** [scoped tool reads and decision checks](investigator.py) and a [Claude Agent SDK adapter](agent.py). Missing evidence or disagreement sends the case to review.
+- **AI assistance** helped me develop this independent prototype and document its limits. I also [tested two local models as graders](PANEL.md), with no authority to approve routes.
+- **What failed** — When I excluded upstream delays from training, the policy missed all ten held-out delays across [three seeds](transfer.json). I kept the deterministic verifier.
+- **Before production** I’d have incident responders independently label new cases, then run the router alongside the on-call team and review every missed upstream delay.
+
 ## What the 112-case result actually measures
 
 | Evidence | What to inspect |
