@@ -1,0 +1,18 @@
+{
+  "challenge_cases": 112,
+  "correct_answers_rejected_for_missing_quality": 6,
+  "lookup_correct": 112,
+  "recorded_balanced": [
+    112,
+    112,
+    112
+  ],
+  "recorded_uniform": [
+    102,
+    102,
+    102
+  ],
+  "seen_flag_patterns": 16,
+  "training_cases": 95,
+  "unseen_flag_patterns": 0
+}

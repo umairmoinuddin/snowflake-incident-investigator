@@ -4,6 +4,31 @@
 
 [Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_policy.py) · [Research capabilities](CAPABILITIES.md)
 
+## What the 112-case result actually measures
+
+| Evidence | What to inspect |
+|---|---|
+| Source code | [Investigator](investigator.py) and [policy training](research_policy.py) |
+| Reproducible experiment | [Run the comparison](evidence.py) and inspect its [recorded output](evidence.json). |
+| Baseline | A lookup table built from 95 training cases matches the balanced policy at 112/112. The unweighted policy gets 102/112 across three seeds. |
+| Measured failure | The unweighted model missed every upstream case. All 16 combinations of the five decision flags in the challenge also occurred in training. New timestamps alone do not demonstrate transfer to unseen rules. |
+| Architectural decision | Keep the deterministic verifier. Treat reweighting as a test of class imbalance. Before considering deployment, evaluate new fault families and compare against the simple lookup again. |
+| Deployment evidence | [Local startup test](test_evidence.py) and [GitHub Actions runs](https://github.com/umairmoinuddin/snowflake-incident-investigator/actions/workflows/tests.yml?query=branch%3Amain). No production deployment is claimed. |
+
+<details>
+<summary>Reproduce the result with Python 3.12 and the standard library</summary>
+
+```sh
+python evidence.py
+python -m unittest -v test_evidence
+```
+
+Rebuild the lookup from training labels, score the 112 cases, compare saved model counts and omit one tool on each of six original cases. The lookup assumes both reads and tests classification only.
+
+The test copies only the listed source files and fixtures into a temporary directory, starts a separate Python process with site packages disabled and compares its output with the recorded JSON. The local replay rejects all six incomplete investigations. Neither a live Claude request nor a Snowflake warehouse is required or verified.
+
+</details>
+
 ## Tool-calling evaluation
 
 **MCP and connector architecture** determine which observations the investigator can request.

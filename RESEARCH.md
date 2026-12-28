@@ -36,7 +36,7 @@ The six original cases informed development. The additional 112 combinations exe
 
 ## Reproduce the study
 
-Use the matching research versions of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/tree/research/agent-evaluation). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
+Use the default branches of the six repositories listed in the [evaluation platform](https://github.com/umairmoinuddin/applied-ai-evaluation-platform). From the platform root, install the dependencies in `acceleration/requirements.txt` with Python 3.12. Place all six checkouts under one parent directory.
 
 ```sh
 python acceleration/run.py .. runs/fixed --age-days 15 --approved-simulation
