@@ -1,0 +1,1946 @@
+{
+  "missing source": [
+    {
+      "seed": 11,
+      "train": 83,
+      "n": 14,
+      "lookup_coverage": 0,
+      "rule_verified": 14,
+      "verified": 4,
+      "rows": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 6,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 7,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 8,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 9,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 10,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 11,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 12,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 13,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "train": 83,
+      "n": 14,
+      "lookup_coverage": 0,
+      "rule_verified": 14,
+      "verified": 4,
+      "rows": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 6,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 7,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 8,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 9,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 10,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 11,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 12,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 13,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ]
+    },
+    {
+      "seed": 47,
+      "train": 83,
+      "n": 14,
+      "lookup_coverage": 0,
+      "rule_verified": 14,
+      "verified": 4,
+      "rows": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 6,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 7,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 8,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 9,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 10,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 11,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 12,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 13,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ]
+    }
+  ],
+  "late report with duplicates": [
+    {
+      "seed": 11,
+      "train": 71,
+      "n": 32,
+      "lookup_coverage": 0,
+      "rule_verified": 32,
+      "verified": 10,
+      "rows": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 6,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 7,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 8,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 9,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 10,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 11,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 12,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 13,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 14,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 15,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 16,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 17,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 18,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 19,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 20,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 21,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 22,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 23,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 24,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 25,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 26,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 27,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 28,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 29,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 30,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 31,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "train": 71,
+      "n": 32,
+      "lookup_coverage": 0,
+      "rule_verified": 32,
+      "verified": 10,
+      "rows": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 6,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 7,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 8,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 9,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 10,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 11,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 12,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 13,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 14,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 15,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 16,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 17,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 18,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 19,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 20,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 21,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 22,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 23,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 24,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 25,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 26,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 27,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 28,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 29,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 30,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 31,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ]
+    },
+    {
+      "seed": 47,
+      "train": 71,
+      "n": 32,
+      "lookup_coverage": 0,
+      "rule_verified": 32,
+      "verified": 17,
+      "rows": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 6,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 7,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 8,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 9,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 10,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 11,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 12,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 13,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 14,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 15,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 16,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 17,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 18,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 19,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 20,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 21,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 22,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 23,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 24,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 25,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 26,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 27,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 28,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 29,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 30,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 31,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ]
+    }
+  ],
+  "upstream delay": [
+    {
+      "seed": 11,
+      "train": 89,
+      "n": 10,
+      "lookup_coverage": 0,
+      "rule_verified": 10,
+      "verified": 0,
+      "rows": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 6,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 7,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 8,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 9,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ]
+    },
+    {
+      "seed": 29,
+      "train": 89,
+      "n": 10,
+      "lookup_coverage": 0,
+      "rule_verified": 10,
+      "verified": 0,
+      "rows": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 6,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 7,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 8,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 9,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ]
+    },
+    {
+      "seed": 47,
+      "train": 89,
+      "n": 10,
+      "lookup_coverage": 0,
+      "rule_verified": 10,
+      "verified": 0,
+      "rows": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 6,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 7,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 8,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 9,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ]
+    }
+  ]
+}

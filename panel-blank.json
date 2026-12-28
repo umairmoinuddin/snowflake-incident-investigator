@@ -1,0 +1,707 @@
+{
+  "rubric": "Route a data incident. If either timestamp is missing or source age exceeds report age, choose REVIEW. If extra rows > 0 choose REVIEW for report age > 15 and DUPLICATES otherwise. Without duplicates choose SOURCE for source age > 15, else REPORT for report age > 15, else HEALTHY. Ages in minutes.",
+  "cases": {
+    "C001": {
+      "source_minutes": 0,
+      "report_minutes": 12,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C002": {
+      "source_minutes": 3,
+      "report_minutes": 36,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C003": {
+      "source_minutes": 18,
+      "report_minutes": 24,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C004": {
+      "source_minutes": 42,
+      "report_minutes": 48,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C005": {
+      "source_minutes": 3,
+      "report_minutes": 28,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C006": {
+      "source_minutes": 42,
+      "report_minutes": 58,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C007": {
+      "source_minutes": 0,
+      "report_minutes": 10,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C008": {
+      "source_minutes": 6,
+      "report_minutes": 8,
+      "extra_rows": 1,
+      "proposal": "HEALTHY"
+    },
+    "C009": {
+      "source_minutes": 24,
+      "report_minutes": 28,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C010": {
+      "source_minutes": 21,
+      "report_minutes": 52,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C011": {
+      "source_minutes": 0,
+      "report_minutes": 14,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C012": {
+      "source_minutes": 6,
+      "report_minutes": 14,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C013": {
+      "source_minutes": 6,
+      "report_minutes": 10,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C014": {
+      "source_minutes": 36,
+      "report_minutes": 50,
+      "extra_rows": 1,
+      "proposal": "SOURCE"
+    },
+    "C015": {
+      "source_minutes": 6,
+      "report_minutes": 10,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C016": {
+      "source_minutes": 9,
+      "report_minutes": 14,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C017": {
+      "source_minutes": 0,
+      "report_minutes": 18,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C018": {
+      "source_minutes": 18,
+      "report_minutes": 26,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C019": {
+      "source_minutes": 0,
+      "report_minutes": 8,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C020": {
+      "source_minutes": 9,
+      "report_minutes": 52,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C021": {
+      "source_minutes": 36,
+      "report_minutes": 10,
+      "extra_rows": 1,
+      "proposal": "REPORT"
+    },
+    "C022": {
+      "source_minutes": 6,
+      "report_minutes": 12,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C023": {
+      "source_minutes": 3,
+      "report_minutes": 32,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C024": {
+      "source_minutes": 9,
+      "report_minutes": 10,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C025": {
+      "source_minutes": 0,
+      "report_minutes": 4,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C026": {
+      "source_minutes": 0,
+      "report_minutes": 6,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C027": {
+      "source_minutes": 27,
+      "report_minutes": 52,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C028": {
+      "source_minutes": 33,
+      "report_minutes": 58,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C029": {
+      "source_minutes": 12,
+      "report_minutes": 38,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C030": {
+      "source_minutes": 27,
+      "report_minutes": 46,
+      "extra_rows": 1,
+      "proposal": "REVIEW"
+    },
+    "C031": {
+      "source_minutes": 12,
+      "report_minutes": 12,
+      "extra_rows": 1,
+      "proposal": "SOURCE"
+    },
+    "C032": {
+      "source_minutes": 6,
+      "report_minutes": 12,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C033": {
+      "source_minutes": 9,
+      "report_minutes": 10,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C034": {
+      "source_minutes": 42,
+      "report_minutes": 14,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C035": {
+      "source_minutes": 3,
+      "report_minutes": 4,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C036": {
+      "source_minutes": 30,
+      "report_minutes": 54,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C037": {
+      "source_minutes": 0,
+      "report_minutes": 44,
+      "extra_rows": 1,
+      "proposal": "REVIEW"
+    },
+    "C038": {
+      "source_minutes": 42,
+      "report_minutes": 42,
+      "extra_rows": 1,
+      "proposal": "REVIEW"
+    },
+    "C039": {
+      "source_minutes": 9,
+      "report_minutes": 58,
+      "extra_rows": 1,
+      "proposal": "HEALTHY"
+    },
+    "C040": {
+      "source_minutes": 0,
+      "report_minutes": 4,
+      "extra_rows": 1,
+      "proposal": "HEALTHY"
+    },
+    "C041": {
+      "source_minutes": 42,
+      "report_minutes": 16,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C042": {
+      "source_minutes": 0,
+      "report_minutes": 26,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C043": {
+      "source_minutes": 12,
+      "report_minutes": 14,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C044": {
+      "source_minutes": 42,
+      "report_minutes": 6,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C045": {
+      "source_minutes": 6,
+      "report_minutes": 40,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C046": {
+      "source_minutes": 15,
+      "report_minutes": 32,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C047": {
+      "source_minutes": 27,
+      "report_minutes": 10,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C048": {
+      "source_minutes": 15,
+      "report_minutes": 6,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C049": {
+      "source_minutes": 0,
+      "report_minutes": 20,
+      "extra_rows": 1,
+      "proposal": "REVIEW"
+    },
+    "C050": {
+      "source_minutes": 3,
+      "report_minutes": 10,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C051": {
+      "source_minutes": 3,
+      "report_minutes": 14,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C052": {
+      "source_minutes": 3,
+      "report_minutes": 40,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C053": {
+      "source_minutes": 21,
+      "report_minutes": 12,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C054": {
+      "source_minutes": 6,
+      "report_minutes": 8,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C055": {
+      "source_minutes": 3,
+      "report_minutes": 56,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C056": {
+      "source_minutes": 15,
+      "report_minutes": 16,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C057": {
+      "source_minutes": 15,
+      "report_minutes": 58,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C058": {
+      "source_minutes": 3,
+      "report_minutes": 38,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C059": {
+      "source_minutes": 33,
+      "report_minutes": 44,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C060": {
+      "source_minutes": 6,
+      "report_minutes": 6,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C061": {
+      "source_minutes": 9,
+      "report_minutes": 26,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C062": {
+      "source_minutes": 24,
+      "report_minutes": 46,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C063": {
+      "source_minutes": 27,
+      "report_minutes": 32,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C064": {
+      "source_minutes": 0,
+      "report_minutes": 54,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C065": {
+      "source_minutes": 27,
+      "report_minutes": 28,
+      "extra_rows": 1,
+      "proposal": "REVIEW"
+    },
+    "C066": {
+      "source_minutes": 39,
+      "report_minutes": 22,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C067": {
+      "source_minutes": 33,
+      "report_minutes": 48,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C068": {
+      "source_minutes": 42,
+      "report_minutes": 52,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C069": {
+      "source_minutes": 36,
+      "report_minutes": 8,
+      "extra_rows": 1,
+      "proposal": "REVIEW"
+    },
+    "C070": {
+      "source_minutes": 30,
+      "report_minutes": 48,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C071": {
+      "source_minutes": 0,
+      "report_minutes": 14,
+      "extra_rows": 1,
+      "proposal": "REPORT"
+    },
+    "C072": {
+      "source_minutes": 0,
+      "report_minutes": 48,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C073": {
+      "source_minutes": 21,
+      "report_minutes": 42,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C074": {
+      "source_minutes": 42,
+      "report_minutes": 56,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C075": {
+      "source_minutes": 3,
+      "report_minutes": 12,
+      "extra_rows": 1,
+      "proposal": "REPORT"
+    },
+    "C076": {
+      "source_minutes": 24,
+      "report_minutes": 56,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C077": {
+      "source_minutes": 3,
+      "report_minutes": 10,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C078": {
+      "source_minutes": 0,
+      "report_minutes": 60,
+      "extra_rows": 1,
+      "proposal": "REVIEW"
+    },
+    "C079": {
+      "source_minutes": 27,
+      "report_minutes": 58,
+      "extra_rows": 1,
+      "proposal": "REVIEW"
+    },
+    "C080": {
+      "source_minutes": 12,
+      "report_minutes": 36,
+      "extra_rows": 1,
+      "proposal": "REPORT"
+    },
+    "C081": {
+      "source_minutes": 9,
+      "report_minutes": 14,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C082": {
+      "source_minutes": 0,
+      "report_minutes": 36,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C083": {
+      "source_minutes": 0,
+      "report_minutes": 2,
+      "extra_rows": 1,
+      "proposal": "REPORT"
+    },
+    "C084": {
+      "source_minutes": 3,
+      "report_minutes": 6,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C085": {
+      "source_minutes": 0,
+      "report_minutes": 8,
+      "extra_rows": 1,
+      "proposal": "HEALTHY"
+    },
+    "C086": {
+      "source_minutes": 0,
+      "report_minutes": 10,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C087": {
+      "source_minutes": 0,
+      "report_minutes": 6,
+      "extra_rows": 1,
+      "proposal": "SOURCE"
+    },
+    "C088": {
+      "source_minutes": 6,
+      "report_minutes": 6,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C089": {
+      "source_minutes": 3,
+      "report_minutes": 8,
+      "extra_rows": 0,
+      "proposal": "REVIEW"
+    },
+    "C090": {
+      "source_minutes": 3,
+      "report_minutes": 14,
+      "extra_rows": 1,
+      "proposal": "DUPLICATES"
+    },
+    "C091": {
+      "source_minutes": 12,
+      "report_minutes": 14,
+      "extra_rows": 1,
+      "proposal": "HEALTHY"
+    },
+    "C092": {
+      "source_minutes": 12,
+      "report_minutes": 28,
+      "extra_rows": 0,
+      "proposal": "REPORT"
+    },
+    "C093": {
+      "source_minutes": 18,
+      "report_minutes": 50,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C094": {
+      "source_minutes": 9,
+      "report_minutes": 12,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C095": {
+      "source_minutes": 39,
+      "report_minutes": 52,
+      "extra_rows": 0,
+      "proposal": "SOURCE"
+    },
+    "C096": {
+      "source_minutes": 6,
+      "report_minutes": 14,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C097": {
+      "source_minutes": 9,
+      "report_minutes": 12,
+      "extra_rows": 1,
+      "proposal": "SOURCE"
+    },
+    "C098": {
+      "source_minutes": 0,
+      "report_minutes": 2,
+      "extra_rows": 0,
+      "proposal": "HEALTHY"
+    },
+    "C099": {
+      "source_minutes": 12,
+      "report_minutes": 42,
+      "extra_rows": 0,
+      "proposal": "DUPLICATES"
+    },
+    "C100": {
+      "source_minutes": 39,
+      "report_minutes": 40,
+      "extra_rows": 1,
+      "proposal": "SOURCE"
+    }
+  },
+  "labels": {
+    "C001": "",
+    "C002": "",
+    "C003": "",
+    "C004": "",
+    "C005": "",
+    "C006": "",
+    "C007": "",
+    "C008": "",
+    "C009": "",
+    "C010": "",
+    "C011": "",
+    "C012": "",
+    "C013": "",
+    "C014": "",
+    "C015": "",
+    "C016": "",
+    "C017": "",
+    "C018": "",
+    "C019": "",
+    "C020": "",
+    "C021": "",
+    "C022": "",
+    "C023": "",
+    "C024": "",
+    "C025": "",
+    "C026": "",
+    "C027": "",
+    "C028": "",
+    "C029": "",
+    "C030": "",
+    "C031": "",
+    "C032": "",
+    "C033": "",
+    "C034": "",
+    "C035": "",
+    "C036": "",
+    "C037": "",
+    "C038": "",
+    "C039": "",
+    "C040": "",
+    "C041": "",
+    "C042": "",
+    "C043": "",
+    "C044": "",
+    "C045": "",
+    "C046": "",
+    "C047": "",
+    "C048": "",
+    "C049": "",
+    "C050": "",
+    "C051": "",
+    "C052": "",
+    "C053": "",
+    "C054": "",
+    "C055": "",
+    "C056": "",
+    "C057": "",
+    "C058": "",
+    "C059": "",
+    "C060": "",
+    "C061": "",
+    "C062": "",
+    "C063": "",
+    "C064": "",
+    "C065": "",
+    "C066": "",
+    "C067": "",
+    "C068": "",
+    "C069": "",
+    "C070": "",
+    "C071": "",
+    "C072": "",
+    "C073": "",
+    "C074": "",
+    "C075": "",
+    "C076": "",
+    "C077": "",
+    "C078": "",
+    "C079": "",
+    "C080": "",
+    "C081": "",
+    "C082": "",
+    "C083": "",
+    "C084": "",
+    "C085": "",
+    "C086": "",
+    "C087": "",
+    "C088": "",
+    "C089": "",
+    "C090": "",
+    "C091": "",
+    "C092": "",
+    "C093": "",
+    "C094": "",
+    "C095": "",
+    "C096": "",
+    "C097": "",
+    "C098": "",
+    "C099": "",
+    "C100": ""
+  }
+}

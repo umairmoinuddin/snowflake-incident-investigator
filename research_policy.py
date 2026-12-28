@@ -21,7 +21,7 @@ def audit(metrics, calls, proposal):
     return investigation.conclude(proposal)["verified"]
 
 
-def train(seed, balanced=False):
+def train(seed, balanced=False, holdout=None):
     torch.manual_seed(seed)
     fixtures = snapshot()
     test = [fixtures[k] for k in sorted(fixtures)]
@@ -39,6 +39,10 @@ def train(seed, balanced=False):
         )
         if x not in test
     ]
+
+    if holdout:
+        trainset = [r for r in trainset if not holdout(r)]
+        challenge = [r for r in challenge if holdout(r)]
 
     # Tabulate the real simulator's observations and grader before sampling.
     def environment(rows):
@@ -133,6 +137,24 @@ def train(seed, balanced=False):
         opt.step()
     after = assess(test)
     stress = assess(challenge)
+    if holdout:
+
+        def key(m):
+            s, r, e = m
+            return ((s or 0) > 15, r > 15, (s or 0) > r, s is None, e > 0)
+
+        lookup = {key(m): classify(m) for m in trainset}
+        if any(key(m) in lookup for m in challenge):
+            raise ValueError("Pattern leakage")
+        return dict(
+            seed=seed,
+            train=len(trainset),
+            n=len(stress),
+            lookup_coverage=0,
+            rule_verified=sum(audit(m, TOOLS, classify(m)) for m in challenge),
+            verified=sum(r["trace_ok"] for r in stress),
+            rows=stress,
+        )
     return {
         "seed": seed,
         "balanced": balanced,

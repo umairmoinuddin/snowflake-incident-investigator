@@ -1,5 +1,17 @@
 # Reinforcement learning for evidence-based Snowflake incident routing
 
+**Does 112/112 survive unfamiliar incidents?** No. Removing every upstream delay before training dropped verified routing to **0/10** for that family across three seeds. [See the nine retraining runs](transfer.json) · [Audit 100 model judgments](PANEL.md)
+
+| Family excluded from training | Seed 11 | Seed 29 | Seed 47 |
+|---|---:|---:|---:|
+| Missing source | 4/14 | 4/14 | 4/14 |
+| Late report with duplicates | 10/32 | 10/32 | 17/32 |
+| Upstream delay | 0/10 | 0/10 | 0/10 |
+
+Each row retrains the balanced policy independently. The last split removes an entire output class. The other splits keep examples of the review action. Some families overlap, so do not pool counts. The five-flag lookup abstains on every held-out case. The rule passes all by construction because it defines the labels. Retain rule verification and collect new examples before trying to generalize.
+
+Run `python transfer.py > observed.json` with the [training dependencies](https://github.com/umairmoinuddin/applied-ai-evaluation-platform/blob/main/acceleration/requirements.txt). [Training code](research_policy.py) rejects overlapping flag patterns. The original study below tested different timestamps on familiar patterns.
+
 **Which incidents disappear inside a 91% score?** The policy missed all ten upstream failures in a 112-case simulation. Inverse-frequency weighting recovered all ten across three seeds. The verifier also caught six correct answers backed by incomplete evidence.
 
 [Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_policy.py) · [Research capabilities](CAPABILITIES.md)
