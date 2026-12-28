@@ -1,5 +1,7 @@
 # Reinforcement learning for evidence-based Snowflake incident routing
 
+[Two model judges](PANEL.md) · [Blind evaluation form](https://umairmoinuddin.github.io/applied-ai-evaluation-platform/review.html). Both models accepted all 50 incorrect proposals. The deterministic rule remains the reference until independent reviewers provide ratings.
+
 **Does 112/112 survive unfamiliar incidents?** No. Removing every upstream delay before training dropped verified routing to **0/10** for that family across three seeds. [See the nine retraining runs](transfer.json) · [Audit 100 model judgments](PANEL.md)
 
 | Family excluded from training | Seed 11 | Seed 29 | Seed 47 |

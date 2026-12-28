@@ -14,3 +14,17 @@ Use Python 3.12. With the recorded model served by local Ollama, run `python pan
 4. Report raw three-way agreement and Cohen’s kappa for each pair. False passes and rejections use the first member of each pair as reference and exclude unsure calls. Review every unresolved ID before claiming consensus. Preserve original ratings separately.
 
 No human ratings have been collected. The model and rule comparison cannot establish agreement with people.
+
+## Second model and baseline
+
+[Open the blind rating form](https://umairmoinuddin.github.io/applied-ai-evaluation-platform/review.html) · [Scoring code](second_judge.py) · [SmolLM2 output](second-judge.json)
+
+| Grader | Correct / 100 | Incorrect proposals accepted / 50 | Correct proposals rejected / 50 |
+|---|---:|---:|---:|
+| Always pass | 50 | 50 | 0 |
+| Llama 3.2 | 43 | 50 | 7 |
+| SmolLM2-135M | 50 | 50 | 0 |
+
+The second model accepted every proposal. Keep both graders advisory. SmolLM2 used next-token Yes/No comparison, while Llama used constrained JSON. Prompt format, model family and size all differ, so this comparison cannot isolate a family effect. Follow [the pinned SmolLM2 setup](https://github.com/umairmoinuddin/governed-text-to-sql/tree/main/open_weights) then run `python second_judge.py /path/to/model > observed.json`. The reference is a rule, not a human rating.
+
+For independent evaluation share only the form. Each reviewer should export a separate file. The form runs in the browser and sends no ratings. Keep files outside the public repository. Do not include previously exposed reviewers in a blind estimate.
