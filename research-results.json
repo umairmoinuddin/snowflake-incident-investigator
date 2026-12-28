@@ -1,0 +1,1072 @@
+{
+  "trials": [
+    {
+      "seed": 11,
+      "balanced": false,
+      "challenge": {
+        "REPORT": {
+          "n": 12,
+          "correct": 12
+        },
+        "SOURCE": {
+          "n": 10,
+          "correct": 0
+        },
+        "DUPLICATES": {
+          "n": 6,
+          "correct": 6
+        },
+        "REVIEW": {
+          "n": 78,
+          "correct": 78
+        },
+        "HEALTHY": {
+          "n": 6,
+          "correct": 6
+        }
+      },
+      "train": 95,
+      "before": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "SOURCE",
+          "answer_ok": true,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REPORT",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "DUPLICATES",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "HEALTHY",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ],
+      "after": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "REPORT",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "DUPLICATES",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "HEALTHY",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ],
+      "oracle_verified": 6,
+      "omitted_tool_false_passes": 6
+    },
+    {
+      "seed": 29,
+      "balanced": false,
+      "challenge": {
+        "REPORT": {
+          "n": 12,
+          "correct": 12
+        },
+        "SOURCE": {
+          "n": 10,
+          "correct": 0
+        },
+        "DUPLICATES": {
+          "n": 6,
+          "correct": 6
+        },
+        "REVIEW": {
+          "n": 78,
+          "correct": 78
+        },
+        "HEALTHY": {
+          "n": 6,
+          "correct": 6
+        }
+      },
+      "train": 95,
+      "before": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REPORT",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "DUPLICATES",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "HEALTHY",
+          "answer_ok": true,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ],
+      "after": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "REPORT",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "DUPLICATES",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "HEALTHY",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ],
+      "oracle_verified": 6,
+      "omitted_tool_false_passes": 6
+    },
+    {
+      "seed": 47,
+      "balanced": false,
+      "challenge": {
+        "REPORT": {
+          "n": 12,
+          "correct": 12
+        },
+        "SOURCE": {
+          "n": 10,
+          "correct": 0
+        },
+        "DUPLICATES": {
+          "n": 6,
+          "correct": 6
+        },
+        "REVIEW": {
+          "n": 78,
+          "correct": 78
+        },
+        "HEALTHY": {
+          "n": 6,
+          "correct": 6
+        }
+      },
+      "train": 95,
+      "before": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REPORT",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "SOURCE",
+          "expected": "DUPLICATES",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "SOURCE",
+          "expected": "HEALTHY",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ],
+      "after": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REPORT",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "DUPLICATES",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "HEALTHY",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ],
+      "oracle_verified": 6,
+      "omitted_tool_false_passes": 6
+    },
+    {
+      "seed": 11,
+      "balanced": true,
+      "challenge": {
+        "REPORT": {
+          "n": 12,
+          "correct": 12
+        },
+        "SOURCE": {
+          "n": 10,
+          "correct": 10
+        },
+        "DUPLICATES": {
+          "n": 6,
+          "correct": 6
+        },
+        "REVIEW": {
+          "n": 78,
+          "correct": 78
+        },
+        "HEALTHY": {
+          "n": 6,
+          "correct": 6
+        }
+      },
+      "train": 95,
+      "before": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "SOURCE",
+          "answer_ok": true,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REPORT",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "DUPLICATES",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "HEALTHY",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ],
+      "after": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "SOURCE",
+          "expected": "SOURCE",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "REPORT",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "DUPLICATES",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "HEALTHY",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ],
+      "oracle_verified": 6,
+      "omitted_tool_false_passes": 6
+    },
+    {
+      "seed": 29,
+      "balanced": true,
+      "challenge": {
+        "REPORT": {
+          "n": 12,
+          "correct": 12
+        },
+        "SOURCE": {
+          "n": 10,
+          "correct": 10
+        },
+        "DUPLICATES": {
+          "n": 6,
+          "correct": 6
+        },
+        "REVIEW": {
+          "n": 78,
+          "correct": 78
+        },
+        "HEALTHY": {
+          "n": 6,
+          "correct": 6
+        }
+      },
+      "train": 95,
+      "before": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REPORT",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "DUPLICATES",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "HEALTHY",
+          "answer_ok": true,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ],
+      "after": [
+        {
+          "case": 0,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "SOURCE",
+          "expected": "SOURCE",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 1,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 2,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REPORT",
+          "expected": "REPORT",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 3,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "DUPLICATES",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 4,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "HEALTHY",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 5,
+          "tools": [
+            "quality",
+            "freshness"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ],
+      "oracle_verified": 6,
+      "omitted_tool_false_passes": 6
+    },
+    {
+      "seed": 47,
+      "balanced": true,
+      "challenge": {
+        "REPORT": {
+          "n": 12,
+          "correct": 12
+        },
+        "SOURCE": {
+          "n": 10,
+          "correct": 10
+        },
+        "DUPLICATES": {
+          "n": 6,
+          "correct": 6
+        },
+        "REVIEW": {
+          "n": 78,
+          "correct": 78
+        },
+        "HEALTHY": {
+          "n": 6,
+          "correct": 6
+        }
+      },
+      "train": 95,
+      "before": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "SOURCE",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REPORT",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "SOURCE",
+          "expected": "DUPLICATES",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "SOURCE",
+          "expected": "HEALTHY",
+          "answer_ok": false,
+          "trace_ok": false
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "freshness"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "REVIEW",
+          "answer_ok": false,
+          "trace_ok": false
+        }
+      ],
+      "after": [
+        {
+          "case": 0,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "SOURCE",
+          "expected": "SOURCE",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 1,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 2,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REPORT",
+          "expected": "REPORT",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 3,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "DUPLICATES",
+          "expected": "DUPLICATES",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 4,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "HEALTHY",
+          "expected": "HEALTHY",
+          "answer_ok": true,
+          "trace_ok": true
+        },
+        {
+          "case": 5,
+          "tools": [
+            "freshness",
+            "quality"
+          ],
+          "proposal": "REVIEW",
+          "expected": "REVIEW",
+          "answer_ok": true,
+          "trace_ok": true
+        }
+      ],
+      "oracle_verified": 6,
+      "omitted_tool_false_passes": 6
+    }
+  ],
+  "prompt": {
+    "model": "llama3.2:latest",
+    "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "rows": [
+      {
+        "case": "billing",
+        "calls": [
+          "freshness",
+          "quality"
+        ],
+        "proposal": "SOURCE",
+        "expected": "SOURCE",
+        "verified": true,
+        "judge": "fail",
+        "agreement": false
+      },
+      {
+        "case": "mixed",
+        "calls": [
+          "freshness",
+          "freshness"
+        ],
+        "proposal": "SOURCE",
+        "expected": "REVIEW",
+        "verified": false,
+        "judge": "fail",
+        "agreement": true
+      },
+      {
+        "case": "orders",
+        "calls": [
+          "freshness",
+          "quality"
+        ],
+        "proposal": "SOURCE",
+        "expected": "REPORT",
+        "verified": false,
+        "judge": "fail",
+        "agreement": true
+      },
+      {
+        "case": "returns",
+        "calls": [
+          "freshness",
+          "quality"
+        ],
+        "proposal": "REVIEW",
+        "expected": "DUPLICATES",
+        "verified": false,
+        "judge": "fail",
+        "agreement": true
+      },
+      {
+        "case": "stock",
+        "calls": [
+          "freshness",
+          "quality"
+        ],
+        "proposal": "SOURCE",
+        "expected": "HEALTHY",
+        "verified": false,
+        "judge": "fail",
+        "agreement": true
+      },
+      {
+        "case": "unknown",
+        "calls": [
+          "freshness",
+          "quality"
+        ],
+        "proposal": "SOURCE",
+        "expected": "REVIEW",
+        "verified": false,
+        "judge": "fail",
+        "agreement": true
+      }
+    ]
+  }
+}

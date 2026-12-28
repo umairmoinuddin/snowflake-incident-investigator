@@ -1,4 +1,10 @@
-# Snowflake incident investigator with Claude Agent SDK
+# Reinforcement learning for evidence-based Snowflake incident routing
+
+**Which incidents disappear inside a 91% score?** The policy missed all ten upstream failures in a 112-case simulation. Inverse-frequency weighting recovered all ten across three seeds. The verifier also caught six correct answers backed by incomplete evidence.
+
+[Research design and findings](RESEARCH.md) · [Recorded results](research-results.json) · [Experiment code](research_policy.py)
+
+## Snowflake incident investigator with Claude Agent SDK
 
 **At 10 a.m., two stale reports looked like the same problem. Only one had stale source data.**
 
