@@ -1,39 +1,13 @@
 # Snowflake incident investigator with Claude Agent SDK
 
-**Two reports are nearly an hour out of date. Do you page the same team for both?**
+**At 10 a.m., two stale reports looked like the same problem. Only one had stale source data.**
 
-## Situation — Two alerts at 10 a.m.
-
-In this synthetic incident replay, the orders report last refreshed at 9:05 a.m. UTC. Billing last refreshed at 9:06. Both missed the 15-minute freshness target by a wide margin.
-
-Imagine you’re on call. You could send both alerts to the upstream team. Then you check the delivery timestamps. **The orders data arrived at 9:57. The latest billing delivery was at 9:08.** That changes the first question you should ask about each report.
+- **Situation** — In this simulation, the orders report was 55 minutes old and the billing report was 54 minutes old.
+- **Task** — Help the on-call engineer decide whom to contact first.
+- **Action** — I built a read-only investigator that compares source and report timestamps, checks for duplicate rows and flags conflicting evidence for human review.
+- **Result** — The orders data was just 3 minutes old, so the engineer could check the reporting task first. Billing’s source was 52 minutes old, pointing to the upstream team.
 
 ![At 10 a.m., the orders source is 3 minutes old and the report is 55 minutes old against a 15-minute freshness target.](preview.png)
-
-## Task — Decide who should investigate first
-
-I wanted the on-call engineer to get a specific next step, see the measurements behind it and know when the evidence was too weak to pick an owner. I also wanted to keep database access and remediation under the operator’s control.
-
-## Action — Give the agent two checks and verify its recommendation
-
-I built a [read-only SQL query](incidents.sql) that captures both timestamps and compares the row count with the number of distinct event IDs. The operator selects one incident. The [Claude Agent SDK adapter](agent.py) exposes two MCP tools for that incident.
-
-- **Freshness** compares the age of the source delivery with the age of the report.
-- **Quality** checks for extra rows that could make a refresh worth investigating even when the timestamps look healthy.
-
-The agent can propose a route. The [Python host](investigator.py) checks that both tools ran, applies its own decision rules and supplies the final action. If the proposal disagrees with the rules or a tool check is missing, the host requests human review. The agent has no SQL console and cannot page a team or restart a job.
-
-## Result — One minute apart, two different investigations
-
-| Incident | Before · Report age alone | After · Evidence and first action |
-| --- | --- | --- |
-| Orders | 55 minutes old | The source is 3 minutes old with no extra rows. **Check the reporting task history** with the pipeline owner. |
-| Billing | 54 minutes old | The source is 52 minutes old with no extra rows. **Ask the upstream owner to verify delivery.** |
-| Mixed | 80 minutes old | The source is 60 minutes old and there are 10 extra rows. **Request human review** before choosing an owner. |
-
-For orders, the useful question became **“When did the reporting task last run, and did it pick up the 9:57 delivery?”** The replay identifies where to look first. Finding the cause still requires the task history.
-
-I ran [24 offline checks](evaluation.py) across six synthetic incidents. All 12 complete, matching paths verified. The host also held back all six conflicting recommendations and all six attempts with an incomplete tool history. These results test the routing safeguards. Live model accuracy and time saved on call remain unmeasured.
 
 ## Try it in a minute
 
