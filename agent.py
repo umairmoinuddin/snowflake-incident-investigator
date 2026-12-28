@@ -67,6 +67,21 @@ async def investigate(case):
                     prompt=messages(), options=options(case, directory)
                 ):
                     if isinstance(message, ResultMessage):
+                        usage = message.usage or {}
+                        case.usage = dict(
+                            turns=message.num_turns,
+                            duration_ms=message.duration_ms,
+                            cost_usd=message.total_cost_usd,
+                            **{
+                                key: usage.get(key)
+                                for key in (
+                                    "input_tokens",
+                                    "output_tokens",
+                                    "cache_read_input_tokens",
+                                    "cache_creation_input_tokens",
+                                )
+                            },
+                        )
                         if message.is_error or message.subtype != "success":
                             break
                         return case.conclude((message.result or "").strip())

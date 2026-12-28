@@ -45,3 +45,27 @@ class Tools(unittest.IsolatedAsyncioTestCase):
             report = await agent.investigate(Investigation(snapshot()["stock"]))
             self.assertEqual(report["route"], "REVIEW")
             self.assertNotIn("private details", str(report))
+
+    async def test_cost_includes_unsuccessful_attempts(self):
+        from evaluation import live
+
+        async def scripted(case):
+            case.read("quality")
+            case.read("freshness")
+            case.usage = {"cost_usd": 0.02}
+            return case.conclude("REPORT")
+
+        result = await live(2, scripted)
+        self.assertEqual(result["successes"], 1)
+        self.assertEqual(result["cost_per_success_usd"], 0.04)
+
+    async def test_failed_review_is_not_a_success(self):
+        from evaluation import live
+
+        async def scripted(case):
+            return dict(case.conclude(None), failure="Timeout")
+
+        result = await live(6, scripted)
+        self.assertEqual(result["successes"], 0)
+        self.assertEqual(result["completed"], 1)
+        self.assertIsNone(result["total_usd"])

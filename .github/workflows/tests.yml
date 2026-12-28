@@ -12,3 +12,5 @@ jobs:
           persist-credentials: false
       - run: python3 -m pip install --only-binary=':all:' -r requirements.txt
       - run: python3 -B -m unittest -v
+      - name: Check offline evaluation
+        run: python3 -B evaluation.py

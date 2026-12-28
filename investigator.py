@@ -3,6 +3,7 @@
 import argparse
 import asyncio
 import json
+import time
 import sqlite3
 from pathlib import Path
 
@@ -59,9 +60,15 @@ class Investigation:
     def __init__(self, metrics):
         self.metrics = metrics
         self.evidence = {}
+        self.calls = []
+        self.usage = {}
 
     def read(self, tool):
-        if tool == "freshness":
+        start = time.perf_counter_ns()
+        hit = tool in self.evidence
+        if hit:
+            result = self.evidence[tool]
+        elif tool == "freshness":
             result = dict(
                 source_minutes=self.metrics[0], report_minutes=self.metrics[1]
             )
@@ -69,7 +76,15 @@ class Investigation:
             result = dict(extra_rows=self.metrics[2])
         else:
             raise ValueError("Unsupported evidence request")
-        return self.evidence.setdefault(tool, result.copy()).copy()
+        answer = self.evidence.setdefault(tool, result.copy()).copy()
+        self.calls.append(
+            dict(
+                tool=tool,
+                cache_hit=hit,
+                elapsed_us=round((time.perf_counter_ns() - start) / 1000, 3),
+            )
+        )
+        return answer
 
     def conclude(self, proposal):
         supported = set(self.evidence) == {
@@ -81,7 +96,9 @@ class Investigation:
             route=route,
             verified=supported,
             action=ACTIONS[route],
-            evidence=self.evidence.copy(),
+            evidence={k: v.copy() for k, v in self.evidence.items()},
+            trajectory=list(self.calls),
+            usage=self.usage.copy(),
         )
 
 

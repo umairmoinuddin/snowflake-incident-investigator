@@ -48,3 +48,11 @@ Create a virtual environment, then install the pinned direct dependencies. Keep 
 ## Origin
 
 After attending Bruce Hopkins’s [Build Production-Ready Agents Using Claude Agent SDK](https://www.oreilly.com/live-events/build-production-ready-agents-using-claude-agent-sdk/0642572413286/0642572517465/), I adapted the ideas of tool use, observation and scoped memory to reporting incidents. This independent, AI-assisted prototype contains original fixtures and code. No class files, customer data or official Snowflake implementation are included.
+
+## Evaluate the path behind a decision
+
+A correct REVIEW label can hide a failed model call. The evaluator requires a verified decision and inspects the actual tool sequence. Run `python evaluation.py` for 24 offline checks across six cases, including reversed tool order, repeated reads, conflicting recommendations and missing evidence. Results contain tool names, cache hits and timings. The SDK adapter also captures available token, turn, duration and cost counters.
+
+After configuring Claude, `python evaluation.py --live 1` opts into one billable investigation. Increase the number up to six to exercise more cases. A transport failure stops the run. The live gate requires a correct verified route and each tool exactly once. Reported cost per success includes failed attempts, and remains unknown if any cost is unavailable or no attempt succeeded. The offline checks cannot establish live accuracy.
+
+[Compare the five project evaluations and remaining gaps](https://github.com/umairmoinuddin/applied-ai-evaluation-platform).
